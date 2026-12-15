@@ -1,0 +1,4 @@
+{
+  "origins": ["https://dx07ffun7finr.cloudfront.net"],
+  "originsRegex": ["http://127\\.0\\.0\\.1:[0-9]+", "http://localhost:[0-9]+"]
+}
